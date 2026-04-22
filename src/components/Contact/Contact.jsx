@@ -8,8 +8,8 @@ const Contact = () => {
       {/* Email */}
       <p>
         📧 Email: 
-        <a href="mailto:yourmail@gmail.com">
-          yourmail@gmail.com
+        <a href="mailto:shwetasharma44100@gmail.com">
+          shwetasharma44100@gmail.com
         </a>
       </p>
 
